@@ -1,30 +1,16 @@
-### Hi, I'm Nischaya 👋
+# 💫 About Me:
+🔭 I'm currently working on An AI-powered K-12 education product at Avenir<br>👯 I'm looking to collaborate on Open-source NLP/Computer Vision tooling, and early-stage AI products in the EdTech or GovTech space<br>🤝 I'm looking for help with Scaling ML models into production (MLOps, deployment pipelines) — I know the theory, want more hands-on practice<br>🌱 I'm currently learning LLM fine-tuning and Retrieval-Augmented Generation (RAG) pipelines<br>💬 Ask me about Computer vision pipelines, time-series forecasting, or turning a messy dataset into something a business can actually act on<br>⚡ Fun fact I built a 99.5%-accurate exam-scanning platform before I ever had a job that required computer vision — just wanted to see if I could.<br>
 
-Data Scientist / AI-ML Engineer with a math-first foundation — currently Founding Technical Contributor (AI/ML) at [Avenir](https://avenir.co.in), building an AI-powered K-12 education product from the ground up.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nischayapadhi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://nischaya-padhi.vercel.app)
 
-I work across the ML stack: from cleaning and engineering data, to building and deploying models, to shipping the product around them.
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%230194E2.svg?style=for-the-badge&logo=mlflow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-**Currently exploring:** NLP, Computer Vision, and applied forecasting  
-**Background:** MSc Data Science (NLP & CV), Manipal Academy of Higher Education | BSc Mathematics, Utkal University
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=nischayapadhi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=nischayapadhi&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=nischayapadhi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
-
-### 🔧 What I work with
-`Python` `SQL` `R` `Scikit-Learn` `TensorFlow` `PyTorch` `OpenCV` `FastAPI` `Streamlit`
-
----
-
-### 📌 A few things I've built
-
-- **[OMR Evaluation SaaS](https://github.com/nischayapadhi/OMR-FRONTEND-CLIENT)** — cloud-native evaluation platform, 99.5% accuracy on scanned answer sheets, built with one other developer. I owned the frontend and RBAC/reporting. [Live demo](https://omr-scanner-poseidon.vercel.app)
-- **[Customer 360](https://github.com/nischayapadhi/customer_360_platform)** — SQL-heavy feature engineering + K-Means clustering to turn retail transactions into marketing segments.
-- **[Supply Chain Command Center](https://github.com/nischayapadhi/Intelligent_Supply_Chain)** — time-series demand forecasting (Prophet) with a Streamlit dashboard.
-- **[E-commerce FAQ Chatbot](https://github.com/nischayapadhi/ecommerce-faq-chatbot)** — semantic search over customer queries using NLTK + GloVe embeddings.
-- **[Hotel Booking Demand Analysis](https://github.com/nischayapadhi/hotel_booking_analysis)** — cancellation/pricing/demand analysis, built end-to-end in Excel.
-
-More on my [portfolio](https://nischaya-padhi.vercel.app).
-
----
-
-### 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/nischayapadhi/) · [Portfolio](https://nischaya-padhi.vercel.app)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
